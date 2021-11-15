@@ -93,6 +93,7 @@ The operating environment for the e-commerce web application is as listed below.
 * Backend: PHP, Laravel Framework.
 ### 2.4 Constraints <br> 
 * We have to finish the project within 2 months.
+* If we could be adding Ai, this web application will be more beneficial for the Owner.
 ### 2.5 Assumptions <br> 
 * Users can read and write English.
 * Users have devices that support internet service.
