@@ -14,11 +14,11 @@
 style='font-size:12.0pt;font-family:"Courier New"'>&nbsp;</span></p>
 
 <p class=MsoNormal style='line-height:150%'><span style='font-size:12.0pt;
-line-height:150%;font-family:"Courier New"'>Date/Location: 13-11-2021, DHAKA</span></p>
+line-height:150%;font-family:"Courier New"'>Date/Location: 10-11-2021, DHAKA</span></p>
 
 <p class=MsoNormal style='line-height:150%'><span style='font-size:12.0pt;
 line-height:150%;font-family:"Courier New"'>Attendees: Shafiul Bashar (SB),
-Sahadat Hossain (SH), Ahmad Samin (AS), Imran Hossain (IH)</span></p>
+Sahadat Hossain Nirob (SH), Ahmad Samin (AS), Imran Hossain (IH)</span></p>
 
 <p class=MsoNormal style='line-height:150%'><span style='font-size:12.0pt;
 line-height:150%;font-family:"Courier New"'>Start Time: [10.00 PM]</span></p>
@@ -152,7 +152,7 @@ line-height:150%'><span style='font-size:12.0pt;line-height:150%;font-family:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
   padding:0in 5.4pt 0in 5.4pt'>
   <p class=MsoNormal align=center style='text-align:center'><span
-  style='font-size:13.0pt'>SB</span></p>
+  style='font-size:13.0pt'>SH, SB</span></p>
   </td>
   <td width=180 valign=top style='width:134.75pt;border-top:none;border-left:
   none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
