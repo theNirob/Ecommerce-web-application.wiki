@@ -46,5 +46,8 @@
     </li>
 </ul>
 <p>
-    · Allocate one/two member to design homepage UI (User Interface) draft.
+<ul>
+    <li>Allocate one/two member to design homepage UI (User Interface) draft.
+   </li>
+</ul>
 </p>
