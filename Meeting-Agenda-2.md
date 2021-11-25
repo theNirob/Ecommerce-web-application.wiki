@@ -3,7 +3,7 @@
     <strong>Meeting Agenda</strong>
 </p>
 <p>
-    Date/Location: 25-November-2021 at 11:00 in google meet.
+    Date/Location: 26-November-2021 at 11:00 in google meet.
 </p>
 <p>
     <strong>Information Updates/Reminders</strong>
