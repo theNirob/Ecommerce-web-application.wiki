@@ -1,5 +1,5 @@
 <p>
-    Date/Location: 21-December-2021 at 11:00 in google meet.
+    Date/Location: 21-December-2021 at 11:00pm in google meet.
 </p>
 <p>
     <strong>Information Updates/Reminders</strong>
