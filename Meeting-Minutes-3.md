@@ -1,4 +1,4 @@
-<p>Date/Location: 23-12-2021, Google meet.&nbsp;</p>
+<p>Date/Location: 22-12-2021, Google meet.&nbsp;</p>
 <p>Attendees: Ahmad Samin (AS), Imran Hossain (IH), Shafiul Bashar (SB), Sahadat Hossain Nirob (SH)</p>
 <p>Start Time: [10.30 PM]</p>
 <p>End Time: [11.59 PM]</p>
@@ -17,9 +17,7 @@
 <li>Coding for &ldquo;searching Item&rdquo; function.</li>
 <li>Coding for "return item" function.</li>
 <li>Coding for " item track" function</li>
-<li>Coding for "creating employee profile" function.</li>
-<li>Coding for "blog" function.</li>
-<li>Coding for "Items create, read, update and delete" function.</li>
+<li>Coding for "account" function.</li>
 </ol>
 <p>&nbsp;</p>
 <table width="645">
@@ -51,7 +49,7 @@
 <p>Action-2</p>
 </td>
 <td width="215">
-<p>SB</p>
+<p>AS</p>
 </td>
 <td width="215">
 <p>01/01/2022</p>
@@ -62,7 +60,7 @@
 <p>Action-3</p>
 </td>
 <td width="215">
-<p>SB</p>
+<p>AS</p>
 </td>
 <td width="215">
 <p>01/01/2022</p>
@@ -73,7 +71,7 @@
 <p>Action-4</p>
 </td>
 <td width="215">
-<p>AS</p>
+<p>IH</p>
 </td>
 <td width="215">
 <p>01/01/2022</p>
@@ -84,7 +82,7 @@
 <p>Action-5</p>
 </td>
 <td width="215">
-<p>AS</p>
+<p>IH</p>
 </td>
 <td width="215">
 <p>01/01/2022</p>
@@ -102,49 +100,3 @@
 </td>
 </tr>
 <tr>
-<td width="215">
-<p>Action-7</p>
-</td>
-<td width="215">
-<p>SH</p>
-</td>
-<td width="215">
-<p>01/01/2022</p>
-</td>
-</tr>
-<tr>
-<td width="215">
-<p>Action-8</p>
-</td>
-<td width="215">
-<p>IH</p>
-</td>
-<td width="215">
-<p>01/01/2022</p>
-</td>
-</tr>
-<tr>
-<td width="215">
-<p>Action-9</p>
-</td>
-<td width="215">
-<p>IH</p>
-</td>
-<td width="215">
-<p>01/01/2022</p>
-</td>
-</tr>
-<tr>
-<td width="215">
-<p>Action-10</p>
-</td>
-<td width="215">
-<p>SB</p>
-</td>
-<td width="215">
-<p>01/01/2022</p>
-</td>
-</tr>
-</tbody>
-</table>
-<p>&nbsp;</p>
